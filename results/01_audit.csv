@@ -1,0 +1,2 @@
+source_lines,unique_line_ids,source_orders,products,calendar_dates,first_date,last_date,sales_errors,profit_errors,month_errors,mixed_orders,inconsistent_skus
+237537,237537,100000,1200,1096,2023-01-01,2025-12-31,0,0,0,0,0

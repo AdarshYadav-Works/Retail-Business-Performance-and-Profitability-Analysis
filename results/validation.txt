@@ -1,0 +1,13 @@
+Task 9  /  automated validation
+Python 3.12.16   SQLite 3.55.0
+Source SHA-256  892cf97f0fc21170cd36081324ea6e7a6109dc23804a494c841e6d891e86ade6
+PASS   All 237,537 source lines have 18 populated fields and unique line IDs.
+PASS   Valid dates, one date, status and country per order, one category and name per SKU.
+PASS   Every line reconciles to quantity x price less discount, and sales less cost.
+PASS   All 100,000 orders accounted for across four statuses.
+PASS   All 1,096 days covered by completed orders.
+PASS   Completed orders  89,114   Sales  54,033,377.13   Gross profit  27,233,615.67
+PASS   Sales, units and gross profit reconcile in all nine analytical breakdowns.
+PASS   All 1,260 dashboard cells reconcile by discount. Category and overall order counts verified.
+PASS   67 products flagged, including 19 priority products.
+Pearson r  0.011793   Break-even unit volume decline  11.92002%

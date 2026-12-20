@@ -1,0 +1,5 @@
+status,order_lines,orders,recorded_value,recorded_gross_profit
+completed,212030,89114,54033377.13,27233615.67
+partially_refunded,12278,5217,3100818.54,1561946.28
+cancelled,6991,2976,1763658.48,892623.55
+refunded,6238,2693,1585665.47,800938.76
